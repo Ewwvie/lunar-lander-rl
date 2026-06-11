@@ -7,6 +7,7 @@ from src.pilot import Pilot
 # Settings
 EPISODES = 500
 TARGET_SCORE = 200
+TARGET_UPDATE = 10
 
 def plot_scores(scores):
     plt.figure(figsize=(10, 5))
