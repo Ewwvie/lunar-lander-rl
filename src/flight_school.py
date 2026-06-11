@@ -20,7 +20,7 @@ def plot_scores(scores):
     plt.legend()
     plt.savefig('plots/training_progress.png')
     plt.close()
-    print("📊 Plot saved to plots/training_progress.png")
+    print("Plot saved to plots/training_progress.png")
 
 def train():
     env = gym.make('LunarLander-v3')
@@ -31,7 +31,7 @@ def train():
     scores = []
     best_score = -float('inf')
 
-    print("🚀 Flight school has started. Let's land this rocket!\n")
+    print(" Flight school has started\n")
 
     for episode in range(1, EPISODES + 1):
         state, _ = env.reset()
@@ -68,7 +68,7 @@ def train():
               f"Best: {best_score:.1f}")
 
         if avg_score >= TARGET_SCORE:
-            print(f"\n🎉 Solved in {episode} episodes! Avg score: {avg_score:.1f}")
+            print(f"\n Solved in {episode} episodes Avg score: {avg_score:.1f}")
             break
 
     plot_scores(scores)
